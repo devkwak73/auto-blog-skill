@@ -275,7 +275,7 @@ NEXT_PUBLIC_GA_ID=    (선택 — Enter로 건너뛸 수 있음)
 ```
 이제 베이스 레포지토리를 fork하겠습니다.
 
-1. 브라우저에서 https://github.com/devkwak73/auction-blog 접속
+1. 브라우저에서 https://github.com/devkwak73/auto-blog-template 접속
 2. 우측 상단 "Fork" 버튼 클릭
 3. Repository name을 "{niche}-blog" 형태로 변경
    (예: health-blog, cooking-blog, finance-blog)
